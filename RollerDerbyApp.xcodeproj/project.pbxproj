@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EE28C5112ED8CBA2009A361C /* ParseSwift in Frameworks */ = {isa = PBXBuildFile; productRef = EE28C5102ED8CBA2009A361C /* ParseSwift */; };
+		EE28C5142ED8CBD2009A361C /* Ably in Frameworks */ = {isa = PBXBuildFile; productRef = EE28C5132ED8CBD2009A361C /* Ably */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		EE28C5012ED8C881009A361C /* RollerDerbyApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RollerDerbyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EE28C5142ED8CBD2009A361C /* Ably in Frameworks */,
+				EE28C5112ED8CBA2009A361C /* ParseSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = RollerDerbyApp;
 			packageProductDependencies = (
+				EE28C5102ED8CBA2009A361C /* ParseSwift */,
+				EE28C5132ED8CBD2009A361C /* Ably */,
 			);
 			productName = RollerDerbyApp;
 			productReference = EE28C5012ED8C881009A361C /* RollerDerbyApp.app */;
@@ -94,6 +103,10 @@
 			);
 			mainGroup = EE28C4F82ED8C881009A361C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EE28C50F2ED8CBA2009A361C /* XCRemoteSwiftPackageReference "Parse-swift" */,
+				EE28C5122ED8CBD2009A361C /* XCRemoteSwiftPackageReference "ably-cocoa" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = EE28C5022ED8C881009A361C /* Products */;
 			projectDirPath = "";
@@ -320,6 +333,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EE28C50F2ED8CBA2009A361C /* XCRemoteSwiftPackageReference "Parse-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/parse-community/Parse-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.14.2;
+			};
+		};
+		EE28C5122ED8CBD2009A361C /* XCRemoteSwiftPackageReference "ably-cocoa" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ably/ably-cocoa";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.53;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EE28C5102ED8CBA2009A361C /* ParseSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EE28C50F2ED8CBA2009A361C /* XCRemoteSwiftPackageReference "Parse-swift" */;
+			productName = ParseSwift;
+		};
+		EE28C5132ED8CBD2009A361C /* Ably */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EE28C5122ED8CBD2009A361C /* XCRemoteSwiftPackageReference "ably-cocoa" */;
+			productName = Ably;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = EE28C4F92ED8C881009A361C /* Project object */;
 }
